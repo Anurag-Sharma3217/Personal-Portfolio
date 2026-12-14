@@ -1,0 +1,109 @@
+/*INDEX.HTML file CSS*/
+
+body {
+    background-color: rgb(93, 146, 231);
+    color: darkblue;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: white;
+    width: fit-content;
+    margin: auto;
+    border-radius: 16px;
+}
+
+.intro {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.middle {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+#end {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+
+/* PROJECT.HTML file CSS*/
+
+.starter {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.project_1 {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.project_2 {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.project_3 {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.end {
+    background-color: white;
+    color: darkblue;
+    margin: 12px;
+    padding: 6px; 
+    border-radius: 16px;
+}
+
+.thank {
+    background-color: white;
+    color: darkblue;
+    padding: 2px;
+    margin: 8px;
+    border-radius: 16px;
+}
+
+/* CSS of about.html file */
+
+.about {
+    background-color: white;
+    color: darkblue;
+    padding: 2px;
+    margin: 8px;
+    border-radius: 16px;
+}
+
+#thank_yoy {
+    background-color: white;
+    color: darkblue;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 16px;
+}

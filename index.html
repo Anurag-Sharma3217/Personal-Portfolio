@@ -6,17 +6,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
     <main>
 
-        <h1>Personal Portfolio</h1>
+        <h1><u>Personal Portfolio</u></h1>
 
-        <section aria-labelledby="intro-heading">
+        <section class="intro">
 
-            <h2 aria-labelledby="intro-heading">Hey, this is Anurag Sharma</h2>
+            <h2>Hey, this is Anurag Sharma</h2>
 
             <p>I am a 15-year-old student,<br>
             I am interested in Automation and Machine Learning.</P>
@@ -33,15 +35,15 @@
 
             <p>Click on Python's logo to get detailed information about my projects:</p>
 
-            <a href="projects.html"><img src="./logoimage/pythonlogo.png" alt="View my Python projects" height="100"></a>
+            <a href="project.html"><img src="./logoimage/pythonlogo.png" alt="View my Python projects" height="100"></a>
 
         </section>
 
         <hr>
 
-        <section aria-labelledby="about-me">
+        <section class="middle">
 
-            <h2 aria-labelledby="about-me">Learn More About Me</h2>
+            <h2>Learn More About Me</h2>
 
             <p>If you are interested in learning more about my journey...</p>
 
@@ -49,13 +51,15 @@
             <a href="about.html"><img src="./logoimage/about.png" alt="About me" height="120"></a>
 
         </section>
-
-        <hr>
-
-        <section>
-            <h2>Thank you for visiting my portfolio.</h2>
-        </section>
-        <hr>
+        
     </main>
+        <hr>
+
+    <footer>
+        
+        <h2 id="end">Thank you for visiting my portfolio.</h2>
+        
+        <hr>
+    </footer>
 </body>
 </html>
